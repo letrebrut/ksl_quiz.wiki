@@ -261,7 +261,7 @@ ksl_models/
 
 학습된 모델 파일(.pth, .pkl)은 아래 구글 드라이브에서 다운로드할 수 있습니다.
 
-🔗 [모델 다운로드 (Google Drive)](여기에_링크_입력)
+🔗 [모델 다운로드 (Google Drive)](https://drive.google.com/drive/folders/1LKg74gDhv3WYrbaxJzL4lXyT1pMQZ9om?usp=sharing)
 
 ---
 
